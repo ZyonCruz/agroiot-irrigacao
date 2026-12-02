@@ -1,0 +1,14 @@
+{
+  "name": "agroiot-dashboard-web",
+  "version": "1.0.0",
+  "description": "Sistema Web e Dashboard IoT - AgroIoT (UNIFACCAMP)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "mysql2": "^3.11.0"
+  }
+}

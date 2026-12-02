@@ -1,0 +1,18 @@
+CREATE DATABASE IF NOT EXISTS agroiot_db;
+USE agroiot_db;
+
+CREATE TABLE IF NOT EXISTS leituras_telemetria (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    etapa INT NOT NULL,
+    status_bomba VARCHAR(50) NOT NULL,
+    nivel_reservatorio INT NOT NULL,
+    data_hora TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS log_atuadores (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    equipamento VARCHAR(50) NOT NULL,
+    estado VARCHAR(20) NOT NULL,
+    motivo VARCHAR(100),
+    data_hora TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
